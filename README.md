@@ -14,7 +14,6 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsmahimasingh/itsmahimasingh/output/light.svg" />
   <img width="100%" alt="Brick breaker game on my contribution graph" src="https://raw.githubusercontent.com/itsmahimasingh/itsmahimasingh/output/light.svg" />
 </picture>
-<img width="100%" alt="Green line that keeps growing" src="https://raw.githubusercontent.com/itsmahimasingh/itsmahimasingh/main/line.svg" />
 
 ### Try my live apps
 
@@ -45,3 +44,5 @@
 ![SQLite](https://img.shields.io/badge/SQLite-1F6FEB?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-1F6FEB?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-1F6FEB?style=for-the-badge&logo=github&logoColor=white)
+
+<img width="100%" alt="Green line that keeps growing" src="https://raw.githubusercontent.com/itsmahimasingh/itsmahimasingh/main/line.svg" />
