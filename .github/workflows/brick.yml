@@ -1,0 +1,28 @@
+name: Brick Breaker
+
+on:
+  schedule:
+    - cron: "0 0 * * *"    # once a day
+  workflow_dispatch:       # lets you run it by hand
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      # draw the game
+      - uses: cyprieng/github-breakout@v1
+        with:
+          github_username: ${{ github.repository_owner }}
+          enable_ghost_bricks: "false"   # every square can break, not only green ones
+          output_path: dist
+
+      # save the pictures in a branch called "output"
+      - uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
