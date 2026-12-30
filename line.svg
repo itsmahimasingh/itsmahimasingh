@@ -1,14 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="822" height="24" viewBox="0 0 822 24">
-  <rect x="15" y="6" width="198" height="12" fill="#9be9a8">
-    <animate attributeName="width" values="0;198;198" keyTimes="0;0.23;1" dur="20s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="213" y="6" width="198" height="12" fill="#40c463">
-    <animate attributeName="width" values="0;0;198;198" keyTimes="0;0.23;0.46;1" dur="20s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="411" y="6" width="198" height="12" fill="#30a14e">
-    <animate attributeName="width" values="0;0;198;198" keyTimes="0;0.46;0.69;1" dur="20s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="609" y="6" width="198" height="12" fill="#216e39">
-    <animate attributeName="width" values="0;0;198;198" keyTimes="0;0.69;0.92;1" dur="20s" repeatCount="indefinite"/>
-  </rect>
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="96" viewBox="0 0 850 96">
+  <path d="M0 48q106.25 -26 212.5 0t212.5 0t212.5 0t212.5 0t212.5 0t212.5 0t212.5 0t212.5 0V96H0Z" fill="#1F6FEB" fill-opacity=".22">
+    <animateTransform attributeName="transform" type="translate" values="0;-425" dur="9s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0 56q106.25 -20 212.5 0t212.5 0t212.5 0t212.5 0t212.5 0t212.5 0t212.5 0t212.5 0V96H0Z" fill="#1F6FEB" fill-opacity=".4">
+    <animateTransform attributeName="transform" type="translate" values="0;-425" dur="7s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0 66q106.25 -16 212.5 0t212.5 0t212.5 0t212.5 0t212.5 0t212.5 0t212.5 0t212.5 0V96H0Z" fill="#1F6FEB" fill-opacity=".85">
+    <animateTransform attributeName="transform" type="translate" values="0;-425" dur="5s" repeatCount="indefinite"/>
+  </path>
 </svg>
