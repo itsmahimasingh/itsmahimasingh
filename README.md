@@ -1,16 +1,15 @@
-## Hi there 👋
+<p align="center">
+  <img alt="Hello World! I'm Mahima" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=32&duration=2000&pause=1500&color=1F6FEB&center=true&vCenter=true&width=850&lines=Hello+World!;I'm+Mahima;Check+out+my+work!" />
+</p>
 
-<!--
-**itsmahimasingh/itsmahimasingh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2 align="center">About Me</h2>
 
-Here are some ideas to get you started:
+<p align="center">
+  AI and Data Science student
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsmahimasingh/itsmahimasingh/output/dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsmahimasingh/itsmahimasingh/output/light.svg" />
+  <img alt="Brick breaker game on my contribution graph" src="https://raw.githubusercontent.com/itsmahimasingh/itsmahimasingh/output/light.svg" />
+</picture>
